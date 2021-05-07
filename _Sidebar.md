@@ -1,2 +1,2 @@
 ## [[Home]]
-## [[Archived wxFB Wiki]]
+## [[Archived wxFB Tutorial]]
